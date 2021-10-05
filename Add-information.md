@@ -24,7 +24,7 @@ In general, the columns of the different sheets have been divided into three lar
 * Green: mandatory information. Only options from the drop-down menu can be selected.
 * Gray: optional information. The data in some of these columns also require specific formatting.
 
-You can find instructions on how to expand the information in the spreadsheet on the pages dedicated to operating data and user data sheets.
+You can find instructions on how to expand the information in the spreadsheet on the pages dedicated to [[operational data|Add-information:-Operational-data]] and [[user data|Add-information:-User-data]] sheets.
 
 # FAQ
 
