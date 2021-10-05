@@ -61,7 +61,7 @@ The columns of this sheet should be in the following format:
 |id*				|Text		|Type of service|
 |service			|Text		|Explanation of the service. This column is not used in the bot programming and only serves to inform the people in charge of including new data about the services.|
 |buttonDefaultDescription	|Text		|Text of the link button to the website of the requested service|
-|buttonIcon			|Icon name	|Button icon. Selected from the Material design icons web. Default: chevron_right|
+|buttonIcon			|Icon name	|Button icon. Selected from the [Material design icons web](https://fonts.google.com/icons). Default: chevron_right|
 |description*			|Text		|Text that will appear in the bot answer at the end of the sentence: “This is the information I have about...”|
 
 \* Mandatory information
