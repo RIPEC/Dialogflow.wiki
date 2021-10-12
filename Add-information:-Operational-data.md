@@ -16,7 +16,7 @@ The formatting of the data in the columns of each sheet will be detailed below. 
 
 # Countries
 
-The columns of this sheet should be in the following format:
+The columns of this sheet must be in the following format:
 
 |Column name		|Format		|Data|
 |--|--|--|
@@ -38,7 +38,7 @@ The entities tab is located on the left menu in the Dialogflow control console. 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vRXLi8VqW2m7Wd1fZh-hRKMen7BvO7vB8GReV1tAwYgGzjlFSG139dGyonDZOpxdCo0lRzwH7wAYhrv/pub?w=1443&h=702" alt="Entities menu" width="930">
 
 # Universities
-The columns of this sheet should be in the following format:
+The columns of this sheet must be in the following format:
 
 |Column name	|Format		|Data|
 |--|--|--|
@@ -54,7 +54,7 @@ The content of this sheet must be added to the Dialogflow entities in the same w
 
 # Services
 
-The columns of this sheet should be in the following format:
+The columns of this sheet must be in the following format:
 
 |Column name			|Format		|Data|
 |--|--|--|
