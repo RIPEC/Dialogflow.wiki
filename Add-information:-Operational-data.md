@@ -72,4 +72,4 @@ In the following image you can see the result of editing the fields of the diffe
 
 ## Add services
 
-Adding new services is considerably more complicated than adding new countries or universities. To do this correctly it is necessary to create a new intent in Dialogflow and add it to the program.
+Adding new services is considerably more complicated than adding new countries or universities. To do this correctly it is necessary to create a new intent in Dialogflow and add it to the program. You can find the detailed process on this [[page|Create-new-service]].
