@@ -68,7 +68,7 @@ The columns of this sheet must be in the following format:
 
 In the following image you can see the result of editing the fields of the different columns:
 
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vSWeiCvzzExE5OKeiR4piSegbtfdMge0TZuI2l9PagH6da3Lrtos5nNmpL59KkTOXFmRzfvc66vKFZO/pub?w=1825&h=655" width="930">
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vSWeiCvzzExE5OKeiR4piSegbtfdMge0TZuI2l9PagH6da3Lrtos5nNmpL59KkTOXFmRzfvc66vKFZO/pub?w=1825&h=655" alt="Service chat example" width="930">
 
 ## Add services
 
