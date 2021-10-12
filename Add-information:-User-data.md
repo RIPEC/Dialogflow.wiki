@@ -15,7 +15,7 @@ The formatting of the data in the columns of each sheet will be detailed below. 
 
 # Embassies
 
-The columns of this sheet should be in the following format:
+The columns of this sheet must be in the following format:
 
 |Column name	|Format		|Data|
 |--|--|--|
@@ -33,7 +33,7 @@ The columns of this sheet should be in the following format:
 
 # ServiceData
 
-The columns of this sheet should be in the following format:
+The columns of this sheet must be in the following format:
 
 |Column name		|Format		|Data|
 |--|--|--|
