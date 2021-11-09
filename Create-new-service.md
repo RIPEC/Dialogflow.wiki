@@ -42,3 +42,44 @@ Normally, the previous step would be the last one you need to do before creating
 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTLe1xKeAPuUQrlr5WOh7Sv1I3V-o8rakGa3VQXmXx0Yuu5ezYbii4sAz-jS1kCWGHZXXuUHeeyfRA_/pub?w=1443&h=702" alt="Fulfillment" width="930">
 
+# Create a new Intent
+
+Creating a new Intent in Dialogflow is not difficult, but you must follow these instructions to the letter so that the program can communicate with the database correctly.
+
+To create a new intent click on the plus symbol in the left menu of the Dialogflow page or click on the Create Intent button in the Intents tab.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTd6--3c0UFJDd4pdMUu4_78u5-JhWOCQZYizZL2DZEi59KJk3UJ-knASt3C4IscJwOcPU6N_L8VsPj/pub?w=1439&h=339" alt="New intent" width="930">
+
+The name of the new Intent must match exactly (including uppercase letters, lowercase letters and spaces) with the id written in the database and in the script
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vSglKMQY8b7LXyGdb9asDLeL2Od5w9NPTq7LruaNUFlHLmpWC0j3iO8-r7W85OlgbEl9KwIjWNjH35N/pub?w=1551&h=591" alt="Intent name">
+
+The next thing to do is to add training phrases. Add all the phrases you think a user might use to ask about the new service you are adding. Dialogflow is able to recognize phrases that do not match exactly so it is better to add a few very different phrases rather than many very similar ones.
+
+It is recommended that in some of the sentences you also include the name of a university and some specific information that the user may request about the new service. The data that may be available for each service are:
+*Web
+*Email
+*Phone
+*Address
+*Hours
+
+When a new training phrase is added, the program will try to identify the parameters that appear in it. If any parameters are not automatically detected, they can be added manually by selecting the desired part of the phrase and choosing the appropriate type in the drop-down menu that will appear.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vSKufFuRePX7MGyXb6u61ChCvHTj_Yqre7C32KDLfBRgSYsKUlPZgim57QR66OhURmY0CvGPkYqp5Ch/pub?w=1392&h=698" alt="Training phrases" width="930">
+
+Two parameters should appear in the Action and parameters section. The data for these parameters are as follows:
+|Required	|Parameter Name		|Entity			|Value			|Is List|
+|--|--|--|--|--|
+|No		|universities		|@universities		|$universities		|No|
+|No		|requiredInformation	|@requiredInformation	|$requiredInformation	|No|
+
+It is very important that the names of the parameters are exactly those in the table above, respecting upper and lower case.
+
+Additionally, you have to assign a default value to the parameters. To do this, select Default value from the menu that appears when you mouse over the right side of the parameter table. Type the word default, all lowercase, in the configuration window and close it. Remember to assign the same value to both parameters.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vQMInXMbNyg0KRVm3lJmmyVyAPNBb7SZvC1ELJ5v4xwCgGXWQ0sEUY4acqrq1MAAYbOFU_5o6oAc0aL/pub?w=1445&h=809" alt="Default value" width="930">
+
+Finally, you must check the option to enable webhook calls for this intent in the Fulfillment section at the bottom of the page.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vQQEy96J8epAazL1m5LXT-UN9SFCc0ilWSTKY4rxVVuPoIYKJeVum3u8qPNrC2BDb-TPHsiMZeE-fHS/pub?w=1395&h=286" alt="Fulfillment" width="800">
+
