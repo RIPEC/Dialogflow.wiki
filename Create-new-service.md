@@ -68,7 +68,7 @@ When a new training phrase is added, the program will try to identify the parame
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vSKufFuRePX7MGyXb6u61ChCvHTj_Yqre7C32KDLfBRgSYsKUlPZgim57QR66OhURmY0CvGPkYqp5Ch/pub?w=1392&h=698" alt="Training phrases" width="930">
 
 Two parameters should appear in the Action and parameters section. The data for these parameters are as follows:
-|Required	|Parameter Name		|Entity			|Value			|Is List|
+|Required	|Parameter name		|Entity			|Value			|Is list|
 |--|--|--|--|--|
 |No		|universities		|@universities		|$universities		|No|
 |No		|requiredInformation	|@requiredInformation	|$requiredInformation	|No|
