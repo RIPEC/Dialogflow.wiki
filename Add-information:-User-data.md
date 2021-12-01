@@ -61,7 +61,7 @@ The other columns are optional, but the more information the table has, the more
 
 ## Tips and tricks
 
-* You can add more than one line in each cell by pressing the key combination Ctrl+Enter. Line breaks will be retained in the bot's responses helping to make the text more readable.
+* You can add more than one line in each cell by pressing the key combination `Ctrl+Enter`. Line breaks will be retained in the bot's responses helping to make the text more readable.
 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTCYGevSW3yzHCA-3hk2Y6fsNjfo_QKnCg1dRL5VS8mnfdOMnqTHjR3_jCT9h5zKOk--WuRzawFl-8Q/pub?w=1243&h=717" alt="More lines" width="930">
 
