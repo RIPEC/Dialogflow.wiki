@@ -48,3 +48,27 @@ The columns of this sheet must be in the following format:
 |otherInformation	|Text		|Other relevant information. This column is not used in the bot programming and only serves to inform the people in charge of including new data about the services.|
 
 \* Mandatory information
+
+# Example
+
+In this section you can see an example of how to add a new row to the service data table. The procedure for adding a new row to the embassy table is similar.
+
+As indicated above, columns with a green header cell background must be filled in by selecting one of the possible values from the drop-down menu. To do this, click on the arrow button on the right side of the cell and select the desired value.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vT_XNLNuc3tXFY_c5RHfhBqFI6UlBvn_iZ-5ki9od6xVjaFUgXpP4veAUJKeMnqb5l4WdvtVgtxOAje/pub?w=1475&h=340" alt="DropDown menu">
+
+The other columns are optional, but the more information the table has, the more useful the answers the bot will be able to give to users. Also remember that the web column can only contain a link to the service's website without any other information.
+
+## Tips and tricks
+
+* You can add more than one line in each cell by pressing the key combination Ctrl+Enter. Line breaks will be retained in the bot's responses helping to make the text more readable.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTCYGevSW3yzHCA-3hk2Y6fsNjfo_QKnCg1dRL5VS8mnfdOMnqTHjR3_jCT9h5zKOk--WuRzawFl-8Q/pub?w=1243&h=717" alt="More lines" width="930">
+
+* You can customise the response and the button (if any) by adding a description to the service. If you leave the cell empty, the default texts will be used.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTVFn_-r1bdD4zlz462I-j63Z7MFYDMM_1uiL74EwB9ySDwrBfSMrKlhOcGDsDOisc9Qlmq0Mc7gTex/pub?w=1579&h=717" alt="Description" width="1200">
+
+* If you copy and paste content from other documents into the table, use the paste values only option from the context menu (right click > paste special > values only). You can also use the keyboard shortcut `Ctrl+Shift+V`. This is not mandatory but helps system maintenance.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vSNihfnhYXSzIJWqRMGcJ0HuF7k9EaV0otOA0b6d9yDcuIkAHEF2MYkgDaVK2bIl6VFfMeKb3FRPoY-/pub?w=1307&h=716" alt="Paste values" width="1030">
