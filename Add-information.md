@@ -28,10 +28,46 @@ You can find instructions on how to expand the information in the spreadsheet on
 
 # FAQ
 
-Dialogflow has a functionality that allows him to answer questions automatically from the information contained in a question and answer document. This functionality appears in the right-hand side menu as [Knowledge](https://cloud.google.com/dialogflow/es/docs/knowledge-connectors). The program allows you to enter information in several ways.
+Dialogflow has a functionality that allows it to answer questions automatically from the information contained in a question and answer document. This functionality appears in the right-hand side menu as [Knowledge](https://cloud.google.com/dialogflow/es/docs/knowledge-connectors). The program allows you to enter information in several ways.
 
-For this project, we have chosen to use a FAQ page inserted directly on the RIPEC project website. The system can download information from the web once a day to keep its responses up to date. The main problem with this method is that Dialogflow cannot access the RIPEC website to download the information automatically. At the time of writing this guide, we have not been able to find out what is preventing this tool from working properly, but it seems that it might be related to [Google's indexing system](https://stackoverflow.com/questions/64898332/error-message-from-dialogflow-while-configuring-knowledge-base-from-url). In a previous test we were able to make it work by registering the ownership of the page and waiting for several months, hopefully this time it will work out the same way.
+## Web
 
-While this is being resolved, the information must be updated manually. Currently, the method that seems to work best is to [upload a CSV file](https://cloud.google.com/dialogflow/es/docs/how/knowledge-bases#supported-content) with the questions in the first column and the answers in the second column.
+For this project, we have chosen to use a FAQ page inserted directly on the RIPEC project website. To add this website as a source of information, click on the New document button on the Knowledge page. Select the options listed in the table below in the Create a new document window.
 
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vRTVKB0cw9BF88cznGmgeJEZUe7E_UzVvQPwXhGWgO05z0vDJeILgOCqDooZU0uuxgPxXe9HdOtKWBQ/pub?w=1485&h=793" alt="History and Training menu" >
+|Knowledge Type	|Mime Type	|DATA SOURCE	|
+|--|--|--|
+|FAQ		|text/html	|URL		|
+
+The system can download information from the web once a day to keep its responses up to date. To do this, check the Enable Automatic Reload option at the bottom of the window.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vS483YtI-05IfxogMUwass62d2y8cAfdJkxZiUvgHThzkMZgE_knI4ZilINxhriQO55T_1Ub4Nif2GC/pub?w=1485&h=793" alt="Select FAQ web" >
+
+It is recommended to perform a manual revision to ensure that the system has detected the questions correctly. Click on the View Detail option next to the document name to see an ordered list of the questions and answers it contains. On this page you can enable automatic reloading, if you did not do so when you added the document, as well as see the date of the last data reload.
+
+If a question was not detected correctly, you can also disable it on this page. Mark the questions you want to delete and select the corresponding option in the top menu (this menu remains hidden if no question is selected). Unfortunately, Dialogflow does not allow you to edit the questions and answers that it has automatically loaded. Currently you can only try to modify the website from which the information is loaded (e.g. by adding html tags to differentiate questions and answers or avoiding splitting answers into several paragraphs) or you can disable the incorrectly loaded questions and try to add them manually in a CSV document, as explained below.
+
+**ATTENTION:** Check that the questions have been loaded correctly each time a modification is made to the project website and remember that it can take up to 24 hours for the system to update after each change.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTdqdcw8ykY8vdTXwibmFM8qRygXscas_8MXkHcF2NGX_xIjBx7Ck9OEHYTtdusfA3OJMsuszrgYb03/pub?w=1485&h=793" alt="Knowledge details" >
+
+The main problem with this method is that Dialogflow cannot access the RIPEC website to download the information automatically. At the time of writing this guide, we have not been able to find out what is preventing this tool from working properly, but it seems that it might be related to [Google's indexing system](https://stackoverflow.com/questions/64898332/error-message-from-dialogflow-while-configuring-knowledge-base-from-url). In a previous test we were able to make it work by registering the ownership of the page and waiting for several months, hopefully this time it will work out the same way.
+
+## CSV
+
+Currently, the method that seems to work best is to [upload a CSV file](https://cloud.google.com/dialogflow/es/docs/how/knowledge-bases#supported-content). This file should have two columns and as many rows as necessary. In the first column you have to write the questions and in the second one the answer to each question.
+
+It is advisable to avoid splitting answers into several paragraphs as well as numbered lists and other special formatting because the programme will ignore them and return all the text in a single paragraph. On the other hand, if several questions have the same answer, you should write each question in a separate row. Alternatively, you could create a [[new Intent|Create-new-service#create-a-new-intent]] with several [training phrases](https://cloud.google.com/dialogflow/es/docs/intents-training-phrases) and a [text response](https://cloud.google.com/dialogflow/es/docs/intents-responses#builtin).
+
+CSV files can be easily generated from a spreadsheet using different tools. For example, in Google Sheets, it is possible to save a sheet as a CSV by clicking: File > Download > Comma-separated values (.csv). In most desktop programs you can select the option to export a sheet in this format from the Save As menu.
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vQg7UB_x7WttSZ9fpu8LvARNDJfDENOFWy6D4n97AEl8MQMnaMMw9f46mXeoFB3qbGX5A-uMg1LOu5T/pub?w=1444&h=718" alt="Create CSV" >
+
+As in the previous section, to upload the document to Dialogflow you must click on the New document button. In this case, the options to select are as follows.
+
+|Knowledge Type	|Mime Type	|DATA SOURCE				|
+|--|--|--|
+|FAQ		|text/csv	|Upload file from your computer		|
+
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vRTVKB0cw9BF88cznGmgeJEZUe7E_UzVvQPwXhGWgO05z0vDJeILgOCqDooZU0uuxgPxXe9HdOtKWBQ/pub?w=1485&h=793" alt="Select CSV" >
+
+
