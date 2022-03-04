@@ -24,13 +24,13 @@ To add a new service to the spreadsheet, a new row must be filled in the Service
 
 The script associated with the spreadsheet is responsible for selecting and returning to dialogflow the answer created from the information of the different sheets and the data provided by the chat user. The main problem with this system is that the data reads from the table are relatively slow. To reduce them as much as possible, new services must now be added manually to the program code. 
 
-The code editor can be accessed from the Tools menu.
+The code editor can be accessed from the Extensions menu.
 
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vQRTdtCcg5e8uvjfbPHTLWyyWTD5PYGfDrY22zd7ZElz1u5EQdOb052G34VI5VptJuyid8FPL8HqrQv/pub?w=797&h=637" alt="Tools menu" width="630">
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vQRTdtCcg5e8uvjfbPHTLWyyWTD5PYGfDrY22zd7ZElz1u5EQdOb052G34VI5VptJuyid8FPL8HqrQv/pub?w=1203&h=444" alt="Script menu" width="700">
 
 You must add the id of the new service to the variable called _universityIntentNames_. 
 
-After that, you must save everything either by using a keyboard shortcut (Ctrl+S in Windows) or by clicking on the icon in the toolbar. A yellow dot next to a file name in the left menu indicates that the file has not been saved after you have made any changes. Make sure everything is saved before proceeding to deploy the new version of the program.
+After that, you must save everything either by using a keyboard shortcut (`Ctrl+S` in Windows) or by clicking on the icon in the toolbar. A yellow dot next to a file name in the left menu indicates that the file has not been saved after you have made any changes. Make sure everything is saved before proceeding to deploy the new version of the program.
 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vR3LN-SNNkJSD-Wz-Fi1k189-fg3iRAWBMubMCce84HiTIkba8BXGLv9tlP9YPkLBF48BBzPjfdfad2/pub?w=1548&h=340" alt="Edit and save">
 
@@ -57,11 +57,12 @@ The name of the new Intent must match exactly (including uppercase letters, lowe
 The next thing to do is to add training phrases. Add all the phrases you think a user might use to ask about the new service you are adding. Dialogflow is able to recognize phrases that do not match exactly so it is better to add a few very different phrases rather than many very similar ones.
 
 It is recommended that in some of the sentences you also include the name of a university and some specific information that the user may request about the new service. The data that may be available for each service are:
-*Web
-*Email
-*Phone
-*Address
-*Hours
+
+* Web
+* Email
+* Phone
+* Address
+* Hours
 
 When a new training phrase is added, the program will try to identify the parameters that appear in it. If any parameters are not automatically detected, they can be added manually by selecting the desired part of the phrase and choosing the appropriate type in the drop-down menu that will appear.
 
